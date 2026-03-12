@@ -1,0 +1,443 @@
+[
+  {
+    "Industry": "Accounting"
+  },
+  {
+    "Industry": "Airlines/Aviation"
+  },
+  {
+    "Industry": "Alternative Dispute Resolution"
+  },
+  {
+    "Industry": "Alternative Medicine"
+  },
+  {
+    "Industry": "Animation"
+  },
+  {
+    "Industry": "Apparel/Fashion"
+  },
+  {
+    "Industry": "Architecture/Planning"
+  },
+  {
+    "Industry": "Arts/Crafts"
+  },
+  {
+    "Industry": "Automotive"
+  },
+  {
+    "Industry": "Aviation/Aerospace"
+  },
+  {
+    "Industry": "Banking/Mortgage"
+  },
+  {
+    "Industry": "Biotechnology/Greentech"
+  },
+  {
+    "Industry": "Broadcast Media"
+  },
+  {
+    "Industry": "Building Materials"
+  },
+  {
+    "Industry": "Business Supplies/Equipment"
+  },
+  {
+    "Industry": "Capital Markets/Hedge Fund/Private Equity"
+  },
+  {
+    "Industry": "Chemicals"
+  },
+  {
+    "Industry": "Civic/Social Organization"
+  },
+  {
+    "Industry": "Civil Engineering"
+  },
+  {
+    "Industry": "Commercial Real Estate"
+  },
+  {
+    "Industry": "Computer Games"
+  },
+  {
+    "Industry": "Computer Hardware"
+  },
+  {
+    "Industry": "Computer Networking"
+  },
+  {
+    "Industry": "Computer Software/Engineering"
+  },
+  {
+    "Industry": "Computer/Network Security"
+  },
+  {
+    "Industry": "Construction"
+  },
+  {
+    "Industry": "Consumer Electronics"
+  },
+  {
+    "Industry": "Consumer Goods"
+  },
+  {
+    "Industry": "Consumer Services"
+  },
+  {
+    "Industry": "Cosmetics"
+  },
+  {
+    "Industry": "Dairy"
+  },
+  {
+    "Industry": "Defense/Space"
+  },
+  {
+    "Industry": "Design"
+  },
+  {
+    "Industry": "E-Learning"
+  },
+  {
+    "Industry": "Education Management"
+  },
+  {
+    "Industry": "Electrical/Electronic Manufacturing"
+  },
+  {
+    "Industry": "Entertainment/Movie Production"
+  },
+  {
+    "Industry": "Environmental Services"
+  },
+  {
+    "Industry": "Events Services"
+  },
+  {
+    "Industry": "Executive Office"
+  },
+  {
+    "Industry": "Facilities Services"
+  },
+  {
+    "Industry": "Farming"
+  },
+  {
+    "Industry": "Financial Services"
+  },
+  {
+    "Industry": "Fine Art"
+  },
+  {
+    "Industry": "Fishery"
+  },
+  {
+    "Industry": "Food Production"
+  },
+  {
+    "Industry": "Food/Beverages"
+  },
+  {
+    "Industry": "Fundraising"
+  },
+  {
+    "Industry": "Furniture"
+  },
+  {
+    "Industry": "Gambling/Casinos"
+  },
+  {
+    "Industry": "Glass/Ceramics/Concrete"
+  },
+  {
+    "Industry": "Government Administration"
+  },
+  {
+    "Industry": "Government Relations"
+  },
+  {
+    "Industry": "Graphic Design/Web Design"
+  },
+  {
+    "Industry": "Health/Fitness"
+  },
+  {
+    "Industry": "Higher Education/Acadamia"
+  },
+  {
+    "Industry": "Hospital/Health Care"
+  },
+  {
+    "Industry": "Hospitality"
+  },
+  {
+    "Industry": "Human Resources/HR"
+  },
+  {
+    "Industry": "Import/Export"
+  },
+  {
+    "Industry": "Individual/Family Services"
+  },
+  {
+    "Industry": "Industrial Automation"
+  },
+  {
+    "Industry": "Information Services"
+  },
+  {
+    "Industry": "Information Technology/IT"
+  },
+  {
+    "Industry": "Insurance"
+  },
+  {
+    "Industry": "International Affairs"
+  },
+  {
+    "Industry": "International Trade/Development"
+  },
+  {
+    "Industry": "Internet"
+  },
+  {
+    "Industry": "Investment Banking/Venture"
+  },
+  {
+    "Industry": "Investment Management/Hedge Fund/Private Equity"
+  },
+  {
+    "Industry": "Judiciary"
+  },
+  {
+    "Industry": "Law Enforcement"
+  },
+  {
+    "Industry": "Law Practice/Law Firms"
+  },
+  {
+    "Industry": "Legal Services"
+  },
+  {
+    "Industry": "Legislative Office"
+  },
+  {
+    "Industry": "Leisure/Travel"
+  },
+  {
+    "Industry": "Library"
+  },
+  {
+    "Industry": "Logistics/Procurement"
+  },
+  {
+    "Industry": "Luxury Goods/Jewelry"
+  },
+  {
+    "Industry": "Machinery"
+  },
+  {
+    "Industry": "Management Consulting"
+  },
+  {
+    "Industry": "Maritime"
+  },
+  {
+    "Industry": "Market Research"
+  },
+  {
+    "Industry": "Marketing/Advertising/Sales"
+  },
+  {
+    "Industry": "Mechanical or Industrial Engineering"
+  },
+  {
+    "Industry": "Media Production"
+  },
+  {
+    "Industry": "Medical Equipment"
+  },
+  {
+    "Industry": "Medical Practice"
+  },
+  {
+    "Industry": "Mental Health Care"
+  },
+  {
+    "Industry": "Military Industry"
+  },
+  {
+    "Industry": "Mining/Metals"
+  },
+  {
+    "Industry": "Motion Pictures/Film"
+  },
+  {
+    "Industry": "Museums/Institutions"
+  },
+  {
+    "Industry": "Music"
+  },
+  {
+    "Industry": "Nanotechnology"
+  },
+  {
+    "Industry": "Newspapers/Journalism"
+  },
+  {
+    "Industry": "Non-Profit/Volunteering"
+  },
+  {
+    "Industry": "Oil/Energy/Solar/Greentech"
+  },
+  {
+    "Industry": "Online Publishing"
+  },
+  {
+    "Industry": "Other Industry"
+  },
+  {
+    "Industry": "Outsourcing/Offshoring"
+  },
+  {
+    "Industry": "Package/Freight Delivery"
+  },
+  {
+    "Industry": "Packaging/Containers"
+  },
+  {
+    "Industry": "Paper/Forest Products"
+  },
+  {
+    "Industry": "Performing Arts"
+  },
+  {
+    "Industry": "Pharmaceuticals"
+  },
+  {
+    "Industry": "Philanthropy"
+  },
+  {
+    "Industry": "Photography"
+  },
+  {
+    "Industry": "Plastics"
+  },
+  {
+    "Industry": "Political Organization"
+  },
+  {
+    "Industry": "Primary/Secondary Education"
+  },
+  {
+    "Industry": "Printing"
+  },
+  {
+    "Industry": "Professional Training"
+  },
+  {
+    "Industry": "Program Development"
+  },
+  {
+    "Industry": "Public Relations/PR"
+  },
+  {
+    "Industry": "Public Safety"
+  },
+  {
+    "Industry": "Publishing Industry"
+  },
+  {
+    "Industry": "Railroad Manufacture"
+  },
+  {
+    "Industry": "Ranching"
+  },
+  {
+    "Industry": "Real Estate/Mortgage"
+  },
+  {
+    "Industry": "Recreational Facilities/Services"
+  },
+  {
+    "Industry": "Religious Institutions"
+  },
+  {
+    "Industry": "Renewables/Environment"
+  },
+  {
+    "Industry": "Research Industry"
+  },
+  {
+    "Industry": "Restaurants"
+  },
+  {
+    "Industry": "Retail Industry"
+  },
+  {
+    "Industry": "Security/Investigations"
+  },
+  {
+    "Industry": "Semiconductors"
+  },
+  {
+    "Industry": "Shipbuilding"
+  },
+  {
+    "Industry": "Sporting Goods"
+  },
+  {
+    "Industry": "Sports"
+  },
+  {
+    "Industry": "Staffing/Recruiting"
+  },
+  {
+    "Industry": "Supermarkets"
+  },
+  {
+    "Industry": "Telecommunications"
+  },
+  {
+    "Industry": "Textiles"
+  },
+  {
+    "Industry": "Think Tanks"
+  },
+  {
+    "Industry": "Tobacco"
+  },
+  {
+    "Industry": "Translation/Localization"
+  },
+  {
+    "Industry": "Transportation"
+  },
+  {
+    "Industry": "Utilities"
+  },
+  {
+    "Industry": "Venture Capital/VC"
+  },
+  {
+    "Industry": "Veterinary"
+  },
+  {
+    "Industry": "Warehousing"
+  },
+  {
+    "Industry": "Wholesale"
+  },
+  {
+    "Industry": "Wine/Spirits"
+  },
+  {
+    "Industry": "Wireless"
+  },
+  {
+    "Industry": "Writing/Editing"
+  }
+]
